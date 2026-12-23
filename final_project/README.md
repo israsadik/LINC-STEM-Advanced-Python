@@ -3,8 +3,7 @@
 LINC-STEM Advanced Python Workshop, Lund University
 
 ## Authors
--Isra Sadik Mustafa
--Verena Sophia Feuerhahn
+Isra Sadik Mustafa & Verena Sophia Feuerhahn
 
 ## About the project
 
