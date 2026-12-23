@@ -1,2 +1,7 @@
 data/
 .venv/
+final_project/train.csv
+final_project/open_validation.csv
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
