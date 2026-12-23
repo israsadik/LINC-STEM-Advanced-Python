@@ -42,6 +42,18 @@ clip the signal between -1 and 1, and adjust our
 position size using 10-day and 60-day volatility
 estimates.
 
+## Testing
+
+We divided the training data into a modelling period
+(2015–2020) and an internal validation period
+(2021–2022).
+
+We compared our strategies using the Sharpe ratio,
+kurtosis and performance after trading costs.
+
+We also checked that removing future observations
+did not change previously generated trading positions.
+
 ## Results
 
 | Metric | Training | Open validation |
