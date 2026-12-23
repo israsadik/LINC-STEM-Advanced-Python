@@ -1,3 +1,9 @@
+# LINC-STEM Advanced Python Workshops
+
+## Final Project
+
+[Algorithmic Trading Project](./final_project/README.md)
+
 # Workshop 2: 01/12/2026
 Today we learned two strategies to trade and implemented on python. 
 
